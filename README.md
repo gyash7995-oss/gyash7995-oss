@@ -22,7 +22,8 @@
 
  I participate in hackathons, competitions, and innovation activities because I enjoy **learning by building**.
 
- My team also secured **1st place at Eureka**.
+ ---> My team also secured **1st place at Eureka 2026 College winner**.
+ ---> My team also secured **1st place at Airis Hackathon**.
 
 > *"I don't just want to learn technology. I want to build with it."* 🚀
 
