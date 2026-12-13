@@ -1,6 +1,6 @@
-<img src="https://raw.githubusercontent.com/gyash7995-oss/Yash_Portfolio/main/assets/yash.png" align="right" width="200" alt="Yash Gupta" />
-
 # Yash Gupta
+
+<img src="https://raw.githubusercontent.com/gyash7995-oss/Yash_Portfolio/main/assets/yash.png" align="right" width="200" alt="Yash Gupta" />
 
 **B.Tech CSE + AI @ Newton School of Technology, Rishihood University**
 
