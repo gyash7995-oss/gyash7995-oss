@@ -1,6 +1,4 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/gyash7995-oss/Yash_Portfolio/main/assets/yash.png" width="170" alt="Yash Gupta" />
+<img src="https://raw.githubusercontent.com/gyash7995-oss/Yash_Portfolio/main/assets/yash.png" align="right" width="200" alt="Yash Gupta" />
 
 # Yash Gupta
 
@@ -12,9 +10,7 @@ Building AI that solves real problems · Delhi, India
 <a href="https://www.linkedin.com/in/y4gs7va"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:gyash7995@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-</div>
-
-<br />
+<br clear="right" />
 
 ## About me
 
