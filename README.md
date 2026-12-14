@@ -4,7 +4,7 @@
 
 **B.Tech CSE + AI @ Newton School of Technology, Rishihood University**
 
-Building AI that solves real problems · Delhi, India
+Building projects that solves real problems · Delhi, India
 
 <a href="https://yashguptaportfolio-kappa.vercel.app"><img src="https://img.shields.io/badge/Portfolio-5B3CF5?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/y4gs7va"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
